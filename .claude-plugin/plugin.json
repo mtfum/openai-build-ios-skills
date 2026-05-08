@@ -1,7 +1,6 @@
 {
   "name": "build-ios-apps",
   "description": "Build iOS apps with workflows for App Intents, SwiftUI UI work, refactors, performance profiling, leak investigation, and simulator debugging.",
-  "version": "1.0.0",
   "author": {
     "name": "mtfum"
   },

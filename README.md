@@ -7,13 +7,24 @@ Provides 8 iOS / Swift / SwiftUI development skills as a Claude Code plugin.
 ## Installation
 
 ```bash
-claude plugin install github:mtfum/openai-build-ios-skills
+# 1. Add the marketplace
+/plugin marketplace add mtfum/openai-build-ios-skills
+
+# 2. Install the plugin
+/plugin install build-ios-apps@openai-build-ios-skills
 ```
 
-Or for local development:
+Or from the CLI:
 
 ```bash
-claude --plugin-dir /path/to/openai-build-ios-plugins
+claude plugin marketplace add mtfum/openai-build-ios-skills
+claude plugin install build-ios-apps@openai-build-ios-skills
+```
+
+For local development:
+
+```bash
+claude --plugin-dir /path/to/openai-build-ios-skills
 ```
 
 ## Skills
