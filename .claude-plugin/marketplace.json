@@ -1,0 +1,21 @@
+{
+  "name": "build-ios-apps",
+  "description": "Build iOS apps with workflows for App Intents, SwiftUI UI work, refactors, performance profiling, leak investigation, and simulator debugging.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "mtfum"
+  },
+  "plugins": [
+    {
+      "name": "build-ios-apps",
+      "source": "./",
+      "description": "Build, profile, debug, and refine iOS apps with SwiftUI and Xcode workflows",
+      "version": "1.0.0",
+      "author": {
+        "name": "mtfum"
+      },
+      "repository": "https://github.com/mtfum/openai-build-ios-skills",
+      "license": "MIT"
+    }
+  ]
+}
